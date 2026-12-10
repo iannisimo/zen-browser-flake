@@ -8,10 +8,10 @@
   outputs = { self, nixpkgs }:
     let
       system = "x86_64-linux";
-      version = "1.25.1b";
+      version = "1.26b";
       downloadUrl = {
 	      url = "https://github.com/zen-browser/desktop/releases/download/${version}/zen.linux-x86_64.tar.xz";
-	      sha256 = "sha256:145fwrslfnc08p95qr4l4aq1lb64p2csqxd17bb1s8214whh069f";
+	      sha256 = "sha256:0b3mr8wacg1jvki6sn48jg55jyxyn3kzhq8xis8cv7ifb08xhrm6";
       };
 
       pkgs = import nixpkgs {
